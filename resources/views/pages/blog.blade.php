@@ -35,7 +35,7 @@
         <h1 class="page-hero__title">{{ sec('blog', 'hero_title', 'The Empetix Journal: Engineering, Growth, Video & Photo Essays.') }}</h1>
         <div class="page-hero__row">
           <div class="page-hero__label">
-            <span class="eyebrow">{{ sec('blog', 'hero_eyebrow', 'Studio Publications') }}</span>
+            <span class="eyebrow">{{ sec('blog', 'hero_eyebrow', 'Publications') }}</span>
           </div>
           <p class="page-hero__lead">
             {{ sec('blog', 'hero_lead', 'Long-form technical articles, system architecture deep-dives, and engineering video episodes from our software and cloud teams. Click any entry to open the full post.') }}

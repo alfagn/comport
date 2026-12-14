@@ -58,6 +58,22 @@
     </div>
   </div>
 
+  {{-- A rejected save used to reload the editor with the old values and no
+       message at all. Say plainly that nothing was saved, and why. --}}
+  @if($errors->any())
+    <div class="form-errors" role="alert" aria-live="assertive">
+      <div class="form-errors__head">
+        <strong>Nothing was saved.</strong>
+        <span>The page still shows the values it had before you pressed save.</span>
+      </div>
+      <ul class="form-errors__list">
+        @foreach($errors->all() as $message)
+          <li>{{ $message }}</li>
+        @endforeach
+      </ul>
+    </div>
+  @endif
+
   <form method="post" enctype="multipart/form-data" action="{{ route('admin.pages.update', $page) }}">
     @csrf @method('PUT')
 

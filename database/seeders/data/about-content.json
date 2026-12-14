@@ -4,13 +4,13 @@
       "key": "established",
       "label": "Establishment & Location Badge",
       "type": "text",
-      "value": "Established 2025 · Cairo"
+      "value": "Established 2025"
     },
     {
       "key": "hero_lead",
       "label": "Hero Introductory Paragraph",
       "type": "textarea",
-      "value": "Empetix Solution was founded in New Cairo by three co-founders uniting executive strategy, operational excellence, and software engineering under one roof—helping ambitious businesses build technology, scale growth, and grow sustainably."
+      "value": "Empetix Solution was founded by three co-founders uniting executive strategy, operational excellence, and software engineering under one roof—helping ambitious businesses build technology, scale growth, and grow sustainably."
     },
     {
       "key": "hero_meta",

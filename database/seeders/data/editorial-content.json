@@ -4,14 +4,14 @@
         "key": "copy_3e8e84b38e6d",
         "label": "SEO Page Title",
         "type": "text",
-        "value": "Empetix — Software Engineering & Cloud Architecture Studio"
+        "value": "Empetix — Software Engineering & Cloud Architecture Company"
     },
     {
         "page": "home",
         "key": "copy_24622118df1b",
         "label": "SEO Meta Description",
         "type": "textarea",
-        "value": "Empetix is a multinational software engineering, SaaS, and cloud architecture studio building web/mobile platforms and high-availability cloud engines."
+        "value": "Empetix is a multinational software engineering, SaaS, and cloud architecture company building web/mobile platforms and high-availability cloud engines."
     },
     {
         "page": "home",
@@ -256,7 +256,7 @@
         "key": "copy_d75b76a6e09c",
         "label": "SEO Meta Description",
         "type": "textarea",
-        "value": "Meet the co-founders leading Empetix's software engineering and cloud architecture practices in Cairo."
+        "value": "Meet the co-founders leading Empetix's software engineering and cloud architecture practices."
     },
     {
         "page": "work",
@@ -284,14 +284,14 @@
         "key": "copy_dca495ea9079",
         "label": "SEO Meta Description",
         "type": "textarea",
-        "value": "Meet the leadership, engineering, product design, and cloud engineering teams at Empetix Solution in New Cairo."
+        "value": "Meet the leadership, engineering, product design, and cloud engineering teams at Empetix Solution."
     },
     {
         "page": "team",
         "key": "copy_be3f40c5f9fe",
         "label": "Hero Lead Paragraph",
         "type": "textarea",
-        "value": "Engineers, product designers, and cloud infrastructure architects working as one multidisciplinary team from New Cairo—without agency layers or external hand-offs."
+        "value": "Engineers, product designers, and cloud infrastructure architects working as one multidisciplinary team—without agency layers or external hand-offs."
     },
     {
         "page": "team",
@@ -382,7 +382,7 @@
         "key": "copy_7f822db55925",
         "label": "Hero Lead Paragraph",
         "type": "textarea",
-        "value": "Welcome to our dedicated careers portal. Explore open engineering, product design, and cloud infrastructure roles across our New Cairo studios—or apply remotely across EMEA."
+        "value": "Welcome to our dedicated careers portal. Explore open engineering, product design, and cloud infrastructure roles across our teams—or apply remotely across EMEA."
     },
     {
         "page": "careers",
@@ -606,7 +606,7 @@
         "key": "copy_1256e49dd66b",
         "label": "SEO Meta Description",
         "type": "textarea",
-        "value": "Read full engineering articles, watch studio video episodes, and explore behind-the-scenes photo essays from Empetix."
+        "value": "Read full engineering articles, watch video episodes, and explore behind-the-scenes photo essays from Empetix."
     },
     {
         "page": "blog",

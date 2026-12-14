@@ -76,7 +76,7 @@
             </div>
 
             <div class="jobs-console__field">
-              <label for="jobs-loc-select" class="jobs-console__label">03 / Studio Location</label>
+              <label for="jobs-loc-select" class="jobs-console__label">03 / Office Location</label>
               <select id="jobs-loc-select" class="jobs-console__select">
                 <option value="all">All Locations</option>
                 <option value="cairo">Cairo, Egypt</option>
@@ -91,7 +91,7 @@
                 <option value="all">All Models</option>
                 <option value="hybrid">Hybrid</option>
                 <option value="remote">Remote-Friendly</option>
-                <option value="onsite">On-Site Studio</option>
+                <option value="onsite">On-Site</option>
               </select>
             </div>
 

@@ -2,7 +2,7 @@
   {
     "page": "home",
     "key": "hero_kicker",
-    "value": "NEW CAIRO, EGYPT"
+    "value": ""
   },
   {
     "page": "home",
@@ -127,7 +127,7 @@
   {
     "page": "about",
     "key": "established",
-    "value": "Established 2025 · Cairo"
+    "value": "Established 2025"
   },
   {
     "page": "about",
@@ -277,7 +277,7 @@
   {
     "page": "blog",
     "key": "hero_eyebrow",
-    "value": "Studio Publications"
+    "value": "Publications"
   },
   {
     "page": "blog",
@@ -297,7 +297,7 @@
   {
     "page": "contact",
     "key": "hero_title",
-    "value": "Start a project, request a technical audit, or partner with our studios."
+    "value": "Start a project, request a technical audit, or partner with our team."
   },
   {
     "page": "contact",
@@ -377,7 +377,7 @@
   {
     "page": "contact",
     "key": "visit_cta",
-    "value": "Schedule an In-Person Studio Visit"
+    "value": "Schedule an In-Person Office Visit"
   },
   {
     "page": "contact",

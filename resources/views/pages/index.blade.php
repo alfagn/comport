@@ -29,7 +29,7 @@
     <!-- ====================================================================
          1. LINK DEVELOPMENT-STYLE 4-SLIDE INTERACTIVE HERO CAROUSEL
          ==================================================================== -->
-    <section class="hero-slider" data-hero-slider aria-label="Featured studio highlights">
+    <section class="hero-slider" data-hero-slider aria-label="Featured highlights">
       <div class="hero-slider__viewport">
 
         @foreach($slides as $i => $slide)
@@ -39,7 +39,7 @@
           </div>
           <div class="container">
             <div class="hero-slide__content">
-              @php($heroKicker = sec('home', 'hero_kicker', 'NEW CAIRO, EGYPT'))
+              @php($heroKicker = sec('home', 'hero_kicker', ''))
               @if($slide->tag || $heroKicker)
                 <div class="hero-slide__meta">
                   @if($slide->tag)<span class="hero-slide__tag">{{ $slide->tag }}</span>@endif
@@ -90,7 +90,7 @@
     </section>
 
     <!-- Continuous Capabilities Ticker -->
-    <div class="ticker" aria-label="Core studio capabilities">
+    <div class="ticker" aria-label="Core capabilities">
       <div class="ticker__track">
         <span class="ticker__item"><span class="ticker__dot"></span>{{ sec('home', 'copy_5ba0a96f0d3c') }}</span>
         <span class="ticker__item"><span class="ticker__dot"></span>{{ sec('home', 'copy_39ef2eb7e25d') }}</span>
@@ -440,7 +440,7 @@
          ==================================================================== -->
     <section class="cta-band" aria-labelledby="careers-band-title">
       <div class="cta-band__media">
-        <img src="{{ content_asset(sec('home', 'copy_b221f03ea2bf')) }}" alt="Empetix engineers and designers collaborating during a studio workshop" width="1600" height="900"/>
+        <img src="{{ content_asset(sec('home', 'copy_b221f03ea2bf')) }}" alt="Empetix engineers and designers collaborating during a workshop" width="1600" height="900"/>
       </div>
       <div class="container cta-band__inner reveal">
         <div class="cta-band__main">

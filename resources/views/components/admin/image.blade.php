@@ -25,10 +25,6 @@
            class="media-uploader__native-input"
            style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;opacity:0;"/>
 
-    @if($current)
-      <input type="hidden" name="{{ $name }}_current" value="{{ $current }}" id="{{ $fieldId }}_current"/>
-    @endif
-
     {{-- Dropzone Area: visible when empty OR as an overlay drop target --}}
     <div class="media-dropzone" id="{{ $fieldId }}_dropzone" role="button" tabindex="0" aria-label="Upload media file">
       <div class="media-dropzone__glow"></div>

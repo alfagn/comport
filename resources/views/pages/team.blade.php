@@ -54,7 +54,7 @@
           <img
             class="team-hero__photo"
             src="{{ content_asset(sec('team', 'copy_38a9b4c47c1d')) }}"
-            alt="Empetix engineers and product designers reviewing layouts together in our New Cairo studio"
+            alt="Empetix engineers and product designers reviewing layouts together in our office"
             width="1600"
             height="900"
           />
@@ -151,7 +151,7 @@
             <img
               class="team-culture__photo"
               src="{{ content_asset(sec('team', 'copy_b221f03ea2bf')) }}"
-              alt="Empetix team members collaborating around a studio workshop table in New Cairo"
+              alt="Empetix team members collaborating around a workshop table in our office"
               width="1600"
               height="900"
               loading="lazy"

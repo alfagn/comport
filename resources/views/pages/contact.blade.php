@@ -33,7 +33,7 @@
           <li><a href="{{ url('/') }}">Home</a></li>
           <li aria-current="page">Contact Us</li>
         </ol>
-        <h1 class="page-hero__title">{{ sec('contact', 'hero_title', 'Start a project, request a technical audit, or partner with our studios.') }}</h1>
+        <h1 class="page-hero__title">{{ sec('contact', 'hero_title', 'Start a project, request a technical audit, or partner with our team.') }}</h1>
         <div class="page-hero__row">
           <div class="page-hero__label">
             <span class="eyebrow eyebrow--inverse">{{ sec('contact', 'copy_591febde720a') }}</span>
@@ -246,7 +246,7 @@
             </div>
 
             <a href="#main-content" class="btn btn--primary">
-              <span>{{ sec('contact', 'visit_cta', 'Schedule an In-Person Studio Visit') }}</span>
+              <span>{{ sec('contact', 'visit_cta', 'Schedule an In-Person Office Visit') }}</span>
               <svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"/>
               </svg>

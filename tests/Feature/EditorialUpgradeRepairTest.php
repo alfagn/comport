@@ -40,7 +40,10 @@ class EditorialUpgradeRepairTest extends TestCase
         PageSection::where('page', 'home')->where('key', 'impact_value_1')->update(['value' => '0']);
         PageSection::where('page', 'home')->where('key', 'impact_heading')->update(['value' => 'My own impact heading']);
         $this->seed(\Database\Seeders\EditorialDefaultsBackfillSeeder::class);
-        $this->assertDatabaseHas('page_sections', ['page' => 'home', 'key' => 'hero_kicker', 'value' => 'NEW CAIRO, EGYPT']);
+        // Assert the shipped default, not a hardcoded string: the copy itself
+        // changes with the site's positioning, the repair mechanism must not.
+        $shippedKicker = \App\Support\EditorialDefaults::rows()['home.hero_kicker']['value'];
+        $this->assertDatabaseHas('page_sections', ['page' => 'home', 'key' => 'hero_kicker', 'value' => $shippedKicker]);
         $this->assertDatabaseHas('page_sections', ['page' => 'home', 'key' => 'hero_secondary_cta', 'value' => '']);
         $this->assertDatabaseHas('page_sections', ['page' => 'home', 'key' => 'impact_value_1', 'value' => '0']);
         $this->assertDatabaseHas('page_sections', ['page' => 'home', 'key' => 'impact_heading', 'value' => 'My own impact heading']);

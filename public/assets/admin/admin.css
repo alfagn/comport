@@ -4420,3 +4420,35 @@ table.dt-table tbody tr:hover td {
   background: var(--surface-2) !important;
   border-color: var(--line) !important;
 }
+
+/* Rejected-save banner on the page content editors. A save that fails
+   validation must never look like a save that worked. */
+.form-errors {
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border: 1px solid #f0b4b4;
+  border-left: 4px solid #c0392b;
+  border-radius: 10px;
+  background: #fdf2f2;
+  color: #7d1f1f;
+}
+
+.form-errors__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+  font-size: 0.95rem;
+}
+
+.form-errors__head span {
+  font-weight: 400;
+  color: #9c4a4a;
+}
+
+.form-errors__list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

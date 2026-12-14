@@ -50,7 +50,7 @@ class ContentListSeeder extends Seeder
             // url holds the Settings KEY whose email the card displays.
             ['Product & Growth Projects', 'For custom web/mobile software builds, FinTech & e-commerce platforms, or full-funnel marketing retainers.', 'NEW BUSINESS', 'SLA: < 24H', null, 'email'],
             ['Corporate Partnerships', 'For dedicated embedded engineering squads, AWS/Shopify Plus co-delivery, and formal enterprise RFPs.', 'ENTERPRISE & ALLIANCES', 'SLA: < 24H', null, 'partners_email'],
-            ['Engineering & Creative Talent', 'For senior engineers, product designers, filmmakers, and performance marketers joining our studios.', 'TALENT & CAREERS', '6 OPEN ROLES', null, 'talent_email'],
+            ['Engineering & Creative Talent', 'For senior engineers, product designers, filmmakers, and performance marketers joining our teams.', 'TALENT & CAREERS', '6 OPEN ROLES', null, 'talent_email'],
             ['Press & Keynotes', 'For conference speaking invitations, podcast appearances, press kits, and industry research citations.', 'MEDIA & SPEAKING', 'PRESS DESK', null, 'press_email'],
         ],
         'contact.promise' => [

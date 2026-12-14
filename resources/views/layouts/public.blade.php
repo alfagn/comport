@@ -286,7 +286,7 @@
       ? \App\Models\Post::published()->take(3)->get()
       : collect();
 @endphp
-<div id="mega-menu" class="mega" role="region" aria-label="Expanded studio directory">
+<div id="mega-menu" class="mega" role="region" aria-label="Expanded site directory">
   <!-- Panel 1: Capabilities & Solutions (Live Services + Live Featured Case Study) -->
   <div id="mega-capabilities" class="mega__panel" data-mega-panel="capabilities">
     <div class="container mega__grid">

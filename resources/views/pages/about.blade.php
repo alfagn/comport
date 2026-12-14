@@ -35,10 +35,10 @@
         <h1 class="page-hero__title">{{ sec('about', 'hero_title', 'Built by engineers and storytellers who got tired of the hand-off gap.') }}</h1>
         <div class="page-hero__row">
           <div class="page-hero__label">
-            <span class="eyebrow">{{ sec('about', 'established', 'Established 2025 · Cairo') }}</span>
+            <span class="eyebrow">{{ sec('about', 'established', 'Established 2025') }}</span>
           </div>
           <p class="page-hero__lead">
-            {{ sec('about', 'hero_lead', 'Empetix Solution was founded in New Cairo by three co-founders uniting executive strategy, operational excellence, and software engineering under one roof—helping ambitious businesses build technology, scale growth, and grow sustainably.') }}
+            {{ sec('about', 'hero_lead', 'Empetix Solution was founded by three co-founders uniting executive strategy, operational excellence, and software engineering under one roof—helping ambitious businesses build technology, scale growth, and grow sustainably.') }}
           </p>
           <div class="page-hero__aside">
             <span class="t-meta">{{ sec('about', 'hero_meta', 'SOFTWARE ENGINEERING · CLOUD & AI ARCHITECTURE') }}</span>
